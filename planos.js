@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', function () {
                        `• Telefone: ${formData.telefone}%0A` +
                        `• Email: ${formData.email}`;
       
-      // Número do WhatsApp
-      const whatsappNumber = '5521964305535';
+      // Número do WhatsApp ATUALIZADO
+      const whatsappNumber = '5521967589679';
       const whatsappURL = `https://wa.me/${whatsappNumber}?text=${mensagem}`;
       
       // Abrir WhatsApp em nova aba
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded', function () {
       // Limpar formulário
       simuladorForm.reset();
       
-      // Mostrar mensagem de sucesso (opcional)
+      // Mostrar mensagem de sucesso
       alert('Redirecionando para o WhatsApp...');
     });
   }
@@ -80,13 +80,6 @@ document.addEventListener('DOMContentLoaded', function () {
   
   // Adicionar classe animated via CSS
   const style = document.createElement('style');
-  style.textContent = `
-    .plano-card.animated,
-    .seguradora-card.animated,
-    .beneficio-item.animated {
-      opacity: 1 !important;
-      transform: translateY(0) !important;
-    }
-  `;
+  style.textContent = `.plano-card.animated, .seguradora-card.animated, .beneficio-item.animated { opacity: 1 !important; transform: translateY(0) !important; }`;
   document.head.appendChild(style);
 });
