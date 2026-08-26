@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', function () {
-  const whatsappNumber = '5521964305535';
+  // Número atualizado
+  const whatsappNumber = '5521967589679';
   const whatsappMessage = encodeURIComponent('Olá! Gostaria de saber mais sobre os produtos da MARF.');
   const whatsappURL = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
 
